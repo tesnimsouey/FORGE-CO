@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/*
+  Tailwind v4 reads design tokens straight from CSS via @theme.
+  Every variable below becomes real utility classes for free:
+  --color-brass  ->  bg-brass, text-brass, border-brass, ...
+  --font-display ->  font-display
+  No tailwind.config.js needed for this.
+*/
+@theme {
+  --color-charcoal: #1b1712; /* primary dark surface */
+  --color-iron: #2a241e; /* secondary dark surface (hovers, cards) */
+  --color-brass: #c89b3c; /* primary accent */
+  --color-copper: #b5502e; /* secondary accent */
+  --color-stone: #ede7da; /* light surface */
+  --color-ash: #f3efe6; /* near-white text on dark */
+
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+}
+
+body {
+  background: var(--color-stone);
+  color: var(--color-charcoal);
+}
