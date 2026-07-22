@@ -1,18 +1,58 @@
 # FORGE-CO
 
-A modern e-commerce web application developed using Next.js and TypeScript.
+> A modern e-commerce web application built with **Next.js**, **React**, and **TypeScript**.
 
-## Project Status
+![Status](https://img.shields.io/badge/Status-Stage%204-success)
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
+![License](https://img.shields.io/badge/License-Private-lightgrey)
 
-🚧 Stage 3 - In Development
+---
 
-Current features:
+## Project Overview
 
-- Responsive homepage
-- Product catalog
+FORGE-CO is a modern e-commerce application focused on delivering a clean shopping experience with a responsive interface and a scalable architecture.
+
+The project is being developed incrementally following multiple development stages.
+
+Current release:
+
+**Stage 4**
+
+---
+
+## Features
+
+### Home Page
+
+- Responsive landing page
+- Hero section
+- Featured products
+- Newsletter section
+- Founder section
+- Product highlights
+
+### Shopping
+
+- Browse all products
 - Product details
+- Dynamic product pages
 - Shopping cart
-- Modern UI
+
+### Checkout
+
+- Checkout form
+- Order validation
+- Order confirmation page
+
+### UI
+
+- Responsive design
+- Modern layout
+- Reusable React components
+
+---
 
 ## Tech Stack
 
@@ -21,6 +61,8 @@ Current features:
 - TypeScript
 - CSS
 - Node.js
+
+---
 
 ## Installation
 
@@ -48,25 +90,70 @@ Open
 http://localhost:3000
 ```
 
-## Folder Structure
+---
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## Project Structure
 
 ```
 src/
- ├── app/
- ├── components/
- ├── lib/
+│
+├── app/
+│   ├── cart/
+│   ├── checkout/
+│   ├── products/
+│   └── ...
+│
+├── components/
+│
+└── lib/
 
 public/
 ```
 
+---
+
+## Development Roadmap
+
+- ✅ Stage 1
+- ✅ Stage 2
+- ✅ Stage 3
+- ✅ Stage 4
+- 🔄 Authentication
+- 🔄 Database Integration
+- 🔄 Orders Management
+- 🔄 Admin Dashboard
+
+---
+
 ## Future Improvements
 
-- Authentication
-- Database integration
-- Checkout
-- Orders
+- User authentication
+- User accounts
+- Persistent shopping cart
+- Product search
+- Product filtering
+- Payment integration
+- Database support
 - Admin dashboard
+
+---
 
 ## Author
 
-Tesnim Souey
+**Tesnim Souey**
+
+Computer Engineering Student
+
+---
+
+## License
+
+This repository is currently intended for educational and portfolio purposes.

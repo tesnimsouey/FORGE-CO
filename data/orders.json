@@ -1,0 +1,18 @@
+[
+  {
+    "customerName": "Tesnimsouey",
+    "email": "souey.tesnim@issatso.u-sousse.tn",
+    "address": "USA",
+    "items": [
+      {
+        "slug": "field-notebook",
+        "name": "The Field Notebook",
+        "price": 28,
+        "quantity": 2
+      }
+    ],
+    "total": 56,
+    "id": "3ee6f9ee-9764-4885-87be-ef1e11b6fc47",
+    "createdAt": "2026-07-22T15:24:57.563Z"
+  }
+]
