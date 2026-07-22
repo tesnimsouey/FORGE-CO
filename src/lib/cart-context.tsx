@@ -13,6 +13,7 @@ type CartContextValue = {
   addItem: (product: Product) => void;
   removeItem: (slug: string) => void;
   updateQuantity: (slug: string, quantity: number) => void;
+  clearCart: () => void;
   totalItems: number;
   totalPrice: number;
 };
@@ -57,6 +58,10 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     );
   }
 
+  function clearCart() {
+    setItems([]);
+  }
+
   // useMemo avoids recalculating these on every render — only when items
   // actually change.
   const totalItems = useMemo(
@@ -73,6 +78,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     addItem,
     removeItem,
     updateQuantity,
+    clearCart,
     totalItems,
     totalPrice,
   };
