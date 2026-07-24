@@ -1,82 +1,97 @@
-# FORGE-CO
+# FORGE & CO.
 
-> A modern e-commerce web application built with **Next.js**, **React**, and **TypeScript**.
+A modern full-stack e-commerce platform built with **Next.js**, **React**, **TypeScript**, and **Prisma**.
 
-![Status](https://img.shields.io/badge/Status-Stage%204-success)
-![Next.js](https://img.shields.io/badge/Next.js-16-black)
-![React](https://img.shields.io/badge/React-19-61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
-![License](https://img.shields.io/badge/License-Private-lightgrey)
+FORGE & CO. is a production-inspired project that simulates a premium online store for makers, developers, designers, and creators. The goal is to explore modern web development practices by building a complete commerce platform from the ground up.
 
 ---
+
+## Current Status
+
+🚧 Active Development
 ## Live Demo
-🚀 https://forge-co-two.vercel.app/
-## Project Overview
 
-FORGE-CO is a modern e-commerce application focused on delivering a clean shopping experience with a responsive interface and a scalable architecture.
+ https://forge-co-two.vercel.app/
 
-The project is being developed incrementally following multiple development stages.
+### Completed
 
-Current release:
-
-**Stage 4**
-
----
-
-## Features
-
-### Home Page
-
-- Responsive landing page
-- Hero section
-- Featured products
-- Newsletter section
-- Founder section
-- Product highlights
-
-### Shopping
-
-- Browse all products
-- Product details
+- Modern responsive landing page
+- Product catalog
 - Dynamic product pages
 - Shopping cart
+- Checkout flow
+- Product loading states
+- Prisma database integration (initial setup)
 
-### Checkout
+### In Progress
 
-- Checkout form
-- Order validation
-- Order confirmation page
+- Authentication
+- User sessions
+- Protected routes
+- Wishlist
+- Reviews
 
-### UI
+### Planned
 
-- Responsive design
-- Modern layout
-- Reusable React components
+- User dashboard
+- Admin dashboard
+- Analytics
+- Order management
+- Customer management
+- Payment integration
+- Deployment
 
 ---
 
 ## Tech Stack
 
-- Next.js
+### Frontend
+
+- Next.js (App Router)
 - React
 - TypeScript
-- CSS
-- Node.js
+- Tailwind CSS
+
+### Backend
+
+- Next.js Route Handlers
+- Prisma ORM
+
+### Database
+
+- PostgreSQL (via Prisma)
 
 ---
 
-## Installation
+## Project Structure
 
-Clone the repository
-
-```bash
-git clone https://github.com/tesnimsouey/FORGE-CO.git
 ```
+src/
+ ├── app/
+ ├── components/
+ └── lib/
+
+prisma/
+ ├── schema.prisma
+ └── seed.ts
+
+public/
+```
+
+---
+
+## Getting Started
 
 Install dependencies
 
 ```bash
 npm install
+```
+
+Generate Prisma Client
+
+```bash
+npx prisma generate
 ```
 
 Run the development server
@@ -85,7 +100,7 @@ Run the development server
 npm run dev
 ```
 
-Open
+Visit
 
 ```
 http://localhost:3000
@@ -93,68 +108,17 @@ http://localhost:3000
 
 ---
 
-## Build for Production
+## Roadmap
 
-```bash
-npm run build
-```
-
----
-
-## Project Structure
-
-```
-src/
-│
-├── app/
-│   ├── cart/
-│   ├── checkout/
-│   ├── products/
-│   └── ...
-│
-├── components/
-│
-└── lib/
-
-public/
-```
-
----
-
-## Development Roadmap
-
-- ✅ Stage 1
-- ✅ Stage 2
-- ✅ Stage 3
-- ✅ Stage 4
-- 🔄 Authentication
-- 🔄 Database Integration
-- 🔄 Orders Management
-- 🔄 Admin Dashboard
-
----
-
-## Future Improvements
-
-- User authentication
-- User accounts
-- Persistent shopping cart
-- Product search
-- Product filtering
-- Payment integration
-- Database support
-- Admin dashboard
-
----
-
-## Author
-
-**Tesnim Souey**
-
-Computer Engineering Student
+- Authentication
+- User Accounts
+- Admin Dashboard
+- Analytics
+- Payment Integration
+- Production Deployment
 
 ---
 
 ## License
 
-This repository is currently intended for educational and portfolio purposes.
+This project is intended for educational and portfolio purposes.
