@@ -2,7 +2,11 @@
 
 import { redirect } from "next/navigation";
 import { getProductBySlug } from "@/lib/products";
-import { createOrder, type OrderItem } from "@/lib/orders";
+import {
+  createOrder,
+  InsufficientStockError,
+  type OrderItem,
+} from "@/lib/orders";
 
 // "use server" at the top of the file marks every export here as a
 // Server Action. React 19 lets a <form action={placeOrder}> call this
@@ -50,7 +54,17 @@ export async function placeOrder(formData: FormData) {
     redirect("/cart");
   }
 
-  const order = await createOrder({ customerName, email, address, items, total });
+  let order;
+  try {
+    order = await createOrder({ customerName, email, address, items, total });
+  } catch (err) {
+    if (err instanceof InsufficientStockError) {
+      redirect(
+        `/checkout?error=out-of-stock&item=${encodeURIComponent(err.productName)}`,
+      );
+    }
+    throw err;
+  }
 
   // redirect() works from inside a Server Action the same way it works
   // in a page — it navigates the visitor's browser, this time to a page
